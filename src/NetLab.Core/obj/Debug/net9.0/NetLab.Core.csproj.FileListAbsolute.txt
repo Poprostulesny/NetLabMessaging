@@ -1,0 +1,11 @@
+C:\Users\jarek\Documents\programowanie\Studia\Programming 3\NetLabMessaging\src\NetLab.Core\obj\Debug\net9.0\NetLab.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jarek\Documents\programowanie\Studia\Programming 3\NetLabMessaging\src\NetLab.Core\obj\Debug\net9.0\NetLab.Core.AssemblyInfoInputs.cache
+C:\Users\jarek\Documents\programowanie\Studia\Programming 3\NetLabMessaging\src\NetLab.Core\obj\Debug\net9.0\NetLab.Core.AssemblyInfo.cs
+C:\Users\jarek\Documents\programowanie\Studia\Programming 3\NetLabMessaging\src\NetLab.Core\obj\Debug\net9.0\NetLab.Core.csproj.CoreCompileInputs.cache
+C:\Users\jarek\Documents\programowanie\Studia\Programming 3\NetLabMessaging\src\NetLab.Core\bin\Debug\net9.0\NetLab.Core.deps.json
+C:\Users\jarek\Documents\programowanie\Studia\Programming 3\NetLabMessaging\src\NetLab.Core\bin\Debug\net9.0\NetLab.Core.dll
+C:\Users\jarek\Documents\programowanie\Studia\Programming 3\NetLabMessaging\src\NetLab.Core\bin\Debug\net9.0\NetLab.Core.pdb
+C:\Users\jarek\Documents\programowanie\Studia\Programming 3\NetLabMessaging\src\NetLab.Core\obj\Debug\net9.0\NetLab.Core.dll
+C:\Users\jarek\Documents\programowanie\Studia\Programming 3\NetLabMessaging\src\NetLab.Core\obj\Debug\net9.0\refint\NetLab.Core.dll
+C:\Users\jarek\Documents\programowanie\Studia\Programming 3\NetLabMessaging\src\NetLab.Core\obj\Debug\net9.0\NetLab.Core.pdb
+C:\Users\jarek\Documents\programowanie\Studia\Programming 3\NetLabMessaging\src\NetLab.Core\obj\Debug\net9.0\ref\NetLab.Core.dll
